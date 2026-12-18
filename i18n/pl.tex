@@ -79,9 +79,10 @@
 \newcommand{\LabelLinkedIn}{LinkedIn:}
 \newcommand{\PortfolioUrlSuffix}{/pl}
 \newcommand{\SummaryText}{%
-  Magister inżynier informatyki z podyplomowym wykształceniem w obszarze cyberbezpieczeństwa specjalizujący się w
-  projektowaniu rozproszonych systemów transmisji czasu rzeczywistego (Java, C, IoT) oraz zaawansowanym przetwarzaniu
-  multimediów (DSP, algorytmy falkowe, kryptografia, steganografia).
+  Magister inżynier informatyki z podyplomowym wykształceniem w obszarze cyberbezpieczeństwa oraz komercyjnym
+  doświadczeniem w obszarze fin-tech, specjalizujący się w projektowaniu rozproszonych systemów transmisji czasu
+  rzeczywistego (Java, C, IoT) oraz zaawansowanym przetwarzaniu multimediów (DSP, algorytmy falkowe, kryptografia,
+  steganografia).
 }
 
 % hobby.tex
@@ -119,7 +120,8 @@
     \item
       Redukcja ruchu wewnętrznego dzięki zastosowaniu binarnego protokołu Protobuf zamiast standardowego protokołu JSON.
     \item
-      Warstwa kliencka w architekturze monorepo, współdzielone paczki UI z aplikacjami Next.js (SSR) oraz React (CSR).
+      Warstwa kliencka w architekturze monorepo, współdzielone paczki UI z aplikacjami Next.js (SSR) oraz React (CSR),
+      stopniowo przepisywane na ekosystem SvelteKit.
     \item
       Stworzenie niestandardowych pluginów Gradle (Kotlin) oraz integracja monorepo ze Spotless, error-prone oraz git hooks.
   }
@@ -129,14 +131,14 @@
   }
   {noisif}
 \AddProjectEntry
-  {Inteligentny dzwonek (rozproszona platforma IoT)}
+  {Rozproszona platforma IoT}
   {2026 -- obecnie}
   {%
     \item
       Moduł ESP32-C3 pod obwód 230V (przekaźniki SSR, transoptor, Ethernet W5500) w architekturze \textit{fail-secure}
       (sprzętowe działanie dzwonka nawet przy awarii MCU).
     \item
-      Lekki serwer Java odciążający moduł IoT z panelem administracyjnym i systemem uprawnień. Dwukierunkowy ruch
+      Lekki serwer Kotlin odciążający moduł IoT z panelem administracyjnym i systemem uprawnień. Dwukierunkowy ruch
       (WebSockets) wystawiony na świat przez tunele Cloudflare Zero Trust.
   }
   {C, CMake, ESP-IDF, FreeRTOS, Kotlin, SvelteKit, MQTT, WebSocket, SQLite, DuckDB, Cloudflare Tunnel, Docker}
@@ -240,7 +242,7 @@
   }
 \AddSkillEntry
   {Protokoły}
-  {TCP, UDP, HTTP, REST, WebSocket, SSE, Protobuf, MQTT (Moquette), AMQP, mDNS, WebRTC, STUN/TURN}
+  {TCP, UDP, HTTP, REST, WebSocket, SSE, Protobuf, MQTT (Moquette), AMQP, mDNS, WebRTC}
 \AddSkillEntry
   {Testowanie}
   {JUnit, Mockito, AssertJ, Testcontainers (testy integracyjne)}
@@ -255,7 +257,7 @@
   {Python, Jupyter Notebook, OpenCV, PyWavelets, Matplotlib, NumPy, SciPy, Pandas, Numba, \LaTeX}
 \AddSkillEntry
   {Frontend}
-  {TypeScript, Next.js, React (Redux Toolkit, TanStack Query), Android (Kotlin, Jetpack Compose), Electron}
+  {TypeScript, Next.js, React (Redux Toolkit, TanStack Query), Android (Kotlin, Jetpack Compose), Electron, SvelteKit}
 \AddSkillEntry
   {DevOps, narzędzia i chmura}
   {%
