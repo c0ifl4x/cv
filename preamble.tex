@@ -100,13 +100,18 @@
 
 % for experience
 \newcommand{\ExperienceList}{}
-\newcommand{\AddExperienceEntry}[5]{\listadd{\ExperienceList}{{#1}|{#2}|{#3}|{#4}|{#5}}}
+\newcommand{\AddExperienceEntry}[6]{\listadd{\ExperienceList}{{#1}|{#2}|{#3}|{#4}|{#5}|{#6}}}
 \def\UnpackExperienceEntry#1{\ProcessExperienceEntry#1}
-\def\ProcessExperienceEntry#1|#2|#3|#4|#5{%
+\def\ProcessExperienceEntry#1|#2|#3|#4|#5|#6{%
   \resumeSubheading{#1}{#2}{#3}{#4}
   \vspace{-3pt}
   \item
-    \small{\textit{#5}}
+    \begin{itemize}[nosep, leftmargin=1.5em, label=$\bullet$]
+      #5
+    \end{itemize}
+    \vspace{3pt}
+    {\small{\textit{#6}}}
+  \vspace{3pt}
 }
 
 % for honors and awards
