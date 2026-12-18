@@ -124,10 +124,14 @@
 
 % for research
 \newcommand{\ResearchList}{}
-\newcommand{\AddResearchEntry}[3]{\listadd{\ResearchList}{{#1}|{#2}|{#3}}}
+\newcommand{\AddResearchEntry}[4]{\listadd{\ResearchList}{{#1}|{#2}|{#3}|{#4}}}
 \def\UnpackResearchEntry#1{\ProcessResearchEntry#1}
-\def\ProcessResearchEntry#1|#2|#3{%
-  \resumeGeneralItem{#1}{#2}{#3}
+\def\ProcessResearchEntry#1|#2|#3|#4{%
+  \ifstrempty{#4}{%
+    \resumeGeneralItem{#1}{#2}{#3}%
+  }{%
+    \resumeGeneralItem{\href{#4}{#1}}{#2}{#3}%
+  }%
 }
 
 % for projects
